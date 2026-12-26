@@ -1,4 +1,4 @@
 "test_id","test_case","expected","observed","pass_fail","evidence"
-"T01","Normal input","1","1","PASS","../evidence/TASK3_CONSOLE.png;TASK3_simulate.log"
-"T02","Missing or empty input (X)","X","X","PASS","../evidence/TASK3_CONSOLE.png;TASK3_simulate.log"
-"T03","Constraint violation (Z input)","X","X","PASS","../evidence/TASK3_CONSOLE.png;TASK3_simulate.log"
+"T01","Normal input","1","1","PASS","../evidence/CONSOLE.png;TASK3_simulate.log"
+"T02","Missing or empty input (X)","X","X","PASS","../evidence/CONSOLE.png;TASK3_simulate.log"
+"T03","Constraint violation (Z input)","X","X","PASS","../evidence/CONSOLE.png;TASK3_simulate.log"

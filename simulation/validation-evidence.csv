@@ -1,5 +1,4 @@
-test_id,test_case,input_or_condition,expected,observed,pass_fail,evidence
-T01,Normal input (valid asserted condition),"reset=0, enable=1, input_a=1, input_b=1",Output 1,Output 1,PASS,practice-data T08; functional model sampled at 71 ns (stimulus begins 70 ns; 1 ns settle)
-T02,Missing or empty input,input_b is blank / missing,Reject record; do not calculate output,Input validation rejects missing required field,PASS,Synthetic validation check: required-field check reports input_b missing; no output value emitted
-T03,Constraint violation,input_a=2 (allowed domain is binary 0 or 1),Reject record; do not calculate output,"Input validation rejects value 2 as outside {0,1}",PASS,Synthetic validation check: binary-domain check reports input_a=2 invalid; no output value emitted
-T04,Reset asserted while all other inputs high,"reset=1, enable=1, input_a=1, input_b=1",Output 0,Output 0,PASS,practice-data T16; observed output 0
+test_id,test_case,input_or_condition,expected,observed,pass_fail,check_time_ns,evidence
+T01,Normal input,"reset=0, enable=1, a=1, b=1",1,1,PASS,170,TASK3_simulate.log
+T02,Missing input (modelled as X),"reset=0, enable=1, a=X, b=1",X,X,PASS,180,TASK3_simulate.log
+T03,Invalid input (modelled as Z),"reset=0, enable=1, a=1, b=Z",X,X,PASS,190,TASK3_simulate.log
