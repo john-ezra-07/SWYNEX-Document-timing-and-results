@@ -76,8 +76,8 @@ The existing baseline Vivado simulation log reports:
 |---|---:|---:|
 | Binary input combinations | 16 | 0 |
 | Normal input | 1 | 0 |
-| Missing/unknown input | 1 | 0 |
-| Invalid/high-impedance input | 1 | 0 |
+| Unknown input (X) | 1 | 0 |
+| High-impedance input (Z) | 1 | 0 |
 | **Total** | **19** | **0** |
 
 **Overall baseline simulation result: PASS**
@@ -106,7 +106,7 @@ The 10 ns interval is a testbench stimulus and observation interval. It is not a
 Three additional validation cases are documented:
 
 - Normal input: expected `1`, observed `1`.
-- Missing/unknown input (`X`): expected `X`, observed `X`.
+- Unknown input (`X`): expected `X`, observed `X`.
 - High-impedance input (`Z`): expected `X`, observed `X`.
 
 These tests demonstrate Verilog four-state simulation behaviour. They do not establish that the physical hardware detects or rejects invalid inputs.
@@ -142,9 +142,8 @@ VLSI_Task04/
 │   └── TASK3_WAVEFORM.png
 │
 ├── report/
-│
-├── README/
-│   └── README.md
+│   ├── SWYNEX_Task04_Report.docx
+│   └── SWYNEX_Task04_Report.pdf
 │
 └── README.md
 ```
@@ -185,7 +184,9 @@ The project separates original input files, working copies, Verilog source files
 
 The original Task 2 and Task 3 project folders are preserved unchanged.
 
-All documented results can be traced to the supplied practice data and retained baseline simulation evidence.
+To reproduce the baseline simulation, open the Verilog design and testbench files in Xilinx Vivado, set `logic_controller_tb` as the simulation top module, run behavioral simulation, and inspect the console and waveform outputs.
+
+The documented results in this Task 04 submission are retained from the Task 03 baseline. A separate Task 04 simulation run is not claimed.
 
 ---
 
