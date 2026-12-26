@@ -1,0 +1,43 @@
+SWYNEX VLSI INTERNSHIP - TASK 04
+TIMING ASSUMPTIONS AND SIMULATION RESULTS
+
+1. Simulation Environment
+The design was functionally simulated using the Vivado XSim simulator.
+The simulation testbench uses the Verilog timescale `1ns / 1ps`.
+
+2. Time Resolution
+The simulator log reports a time resolution of 1 ps.
+
+3. Test Timing
+The testbench applies each of the 16 binary input combinations and waits
+10 ns before checking the output.
+Three additional validation checks are also performed, each with a
+10 ns checking interval.
+
+4. Total Simulation Duration
+16 binary tests x 10 ns = 160 ns.
+3 additional checks x 10 ns = 30 ns.
+Total testbench duration = 190 ns.
+
+5. Simulation Results
+Total tests: 19
+Passed: 19
+Failed: 0
+Overall functional simulation result: PASS.
+
+6. Timing Assumptions
+The controller is a combinational logic design.
+No clock signal or operating frequency is defined.
+The 10 ns interval is a testbench stimulus and observation interval.
+It is not a measured circuit propagation delay.
+
+7. Limitations
+This simulation does not establish physical FPGA timing performance.
+No static timing analysis, setup/hold analysis, clock-domain analysis,
+or hardware measurement was performed.
+The X and Z tests check Verilog four-state simulation behaviour;
+they do not demonstrate a separate hardware input-validation circuit.
+
+8. Evidence Source
+The results above are from the existing Task 3 baseline simulation.
+The original Vivado simulation log is preserved as TASK3_simulate.log.
